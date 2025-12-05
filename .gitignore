@@ -1,0 +1,56 @@
+# -------------------------
+# Python Virtual Environments
+# -------------------------
+venv/
+.venv/
+env/
+.env/
+
+# -------------------------
+# Python Cache
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# -------------------------
+# Virtual Environment Files
+# -------------------------
+pip-wheel-metadata/
+pip-selfcheck.json
+
+# -------------------------
+# Streamlit Cache
+# -------------------------
+.streamlit/
+.streamlit/cache/
+.streamlit/secrets.toml
+
+# -------------------------
+# TensorFlow / Keras Artifacts
+# -------------------------
+*.keras
+*.h5
+*.tflite
+*.pb
+saved_models/
+checkpoint/
+logs/
+
+# -------------------------
+# Jupyter Notebook Checkpoints
+# -------------------------
+.ipynb_checkpoints/
+
+# -------------------------
+# OS Cache Files
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Environment files
+# -------------------------
+*.env
